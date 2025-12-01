@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emily the Strange - Loja Oficial</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- menu de navegação -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-moon-stars"></i> Emily the Strange
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Mundo Emily</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Quadrinhos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Coleções</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Parcerias</a>
+                    </li>
+                </ul>
+                <form class="d-flex me-2">
+                    <input class="form-control me-2 search-input" type="search" placeholder="Pesquisar">
+                    <button class="btn btn-outline-light" type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-heart"></i> 
+                            <span class="d-none d-md-inline">Favoritos</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-person-circle"></i> 
+                            <span class="d-none d-md-inline">Minha Conta</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <div class="hero-content">
+                <h1 class="display-3">EMILY THE STRANGE</h1>
+                <p class="lead">O importante é ser você, mesmo que seja... ESTRANHO!</p>
+                <a href="#produtos" class="btn btn-dark btn-lg mt-3">
+                    <i class="bi bi-skull"></i> Explorar o Mundo de Emily
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- categorias -->
+    <div class="container my-5">
+        <h2 class="section-title text-center mb-4">Categorias</h2>
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="categoria-card text-center">
+                    <div class="categoria-icon">
+                        <i class="bi-jacket"></i>
+                    </div>
+                    <h5>Vestuário</h5>
+                    <p class="text-muted">Camisetas, moletons e mais</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="categoria-card text-center">
+                    <div class="categoria-icon">
+                        <i class="bi bi-bag"></i>
+                    </div>
+                    <h5>Acessórios e Decoração</h5>
+                    <p class="text-muted">Pelúcias, Funko Pop's, </p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="categoria-card text-center">
+                    <div class="categoria-icon">
+                        <i class="bi bi-journal"></i>
+                    </div>
+                    <h5>Papelaria</h5>
+                    <p class="text-muted">Cadernos, adesivos e mais</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="categoria-card text-center">
+                    <div class="categoria-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+                    <h5>Coleções</h5>
+                    <p class="text-muted">Itens especiais e limitos</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- carousel -->
+    <div class="container my-5">
+        <h2 class="section-title text-center mb-4">Novidades</h2>
+        <div id="carouselDestaques" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselDestaques" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselDestaques" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselDestaques" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="pelucia.jpg" class="d-block w-100" alt="Coleção Emily">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Nova Coleção Pelúcias</h5>
+                        <p>Pelúcias exclusivas dos gatos de Emily</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="calendario.jpg" class="d-block w-100" alt="Acessórios">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Linha do Tempo</h5>
+                        <p>Calendário personalizado 2026 de Emily the Strange</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="tarot.jpg" class="d-block w-100" alt="Papelaria">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Oráculo Estranho</h5>
+                        <p>Baralho de tarot personalizado de Emily the Strange</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaques" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaques" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- cards -->
+    <div class="container my-5" id="produtos">
+        <h2 class="section-title text-center mb-4">Nossos Produtos</h2>
+        <div class="row g-4">
+            <!-- primeiro produto -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card product-card h-100">
+                    <span class="badge badge-dark">Novo</span>
+                    <img src="camisa.jpg" class="card-img-top" alt="Camiseta Emily">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Camiseta Emily Angel</h5>
+                        <p class="card-text">Camiseta preta com estampa exclusiva da Emily e seus gatos.</p>
+                        <div class="mt-auto">
+                            <p class="price">R$ 79,90</p>
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-bag-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- segundo produto -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card product-card h-100">
+                    <span class="badge badge-sale">-13%</span>
+                    <img src="moletom.jpg" class="card-img-top" alt="Moletom Emily">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Moletom Especial Natal</h5>
+                        <p class="card-text">Moletom preto com capuz e estampa personalizada de Natal.</p>
+                        <div class="mt-auto">
+                            <p class="price">R$ 149,90 <small class="text-muted text-decoration-line-through">R$ 169,90</small></p>
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-bag-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- terceiro produto -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card product-card h-100">
+                    <img src="touca.jpg" class="card-img-top" alt="Touca Emily">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Touca Emily the Strange</h5>
+                        <p class="card-text">Touca da Emily com logo bordado da Emily.</p>
+                        <div class="mt-auto">
+                            <p class="price">R$ 59,90</p>
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-bag-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- quarto produto -->
+            <div class="col-md-6 col-lg-3">
+                <div class="card product-card h-100">
+                    <span class="badge badge-dark">Limitado</span>
+                    <img src="sombra.jpg" class="card-img-top" alt="Caderno Emily">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Paleta de Sombras</h5>
+                        <p class="card-text">Paleta personalizada de sombras de maquiagem no formato da guitarra do universo de Emily.</p>
+                        <div class="mt-auto">
+                            <p class="price">R$ 39,90</p>
+                            <button class="btn btn-dark w-100">
+                                <i class="bi bi-bag-plus"></i> Adicionar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- botão pra ver mais produtos -->
+        <div class="text-center mt-5">
+            <button class="btn btn-outline-dark btn-lg">
+                <i class="bi bi-arrow-down"></i> Ver Mais Produtos Estranhos
+            </button>
+        </div>
+    </div>
+
+    <!-- newsletter -->
+    <section class="newsletter-section py-5">
+        <div class="container text-center">
+            <h3 class="section-title">Junte-se ao nosso clube</h3>
+            <p class="mb-4">Receba novidades, ofertas exclusivas e mergulhe no universo de Emily</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <input type="email" class="form-control newsletter-input" placeholder="Seu e-mail mais bizarro...">
+                        <button class="btn btn-dark" type="button">
+                            <i class="bi bi-send"></i> Enviar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- rodapé -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="bi bi-moon-stars"></i> Emily the Strange</h5>
+                    <p>Desde 1991 trazendo o lado sombrio e misterioso para o mundo da moda e dos quadrinhos.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Nossos Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-light">Loja</a></li>
+                        <li><a href="#" class="text-light">Coleções</a></li>
+                        <li><a href="#" class="text-light">The Art of Emily the Strange</a></li>
+                        <li><a href="#" class="text-light">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contate-nos</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-envelope"></i> contato@emilystrange.com</li>
+                        <li><i class="bi bi-whatsapp"></i> (13) 66666-6666</li>
+                        <li><i class="bi bi-geo-alt"></i> R. do Gato, 13 - Transilvânia</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
